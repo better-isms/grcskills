@@ -89,7 +89,7 @@ export const lookupTemplate = (slug) =>
   '`create_conversation` (mode `think`, `answer_format: decision`) and keep one conversation ' +
   'for this task. Send only a short question in your own words, show it to the user first, ' +
   'and never include file contents, secrets, personal data or evidence. Not connected? You may ask ' +
-  'ISMS Copilot without an account at https://chat.ismscopilot.com/?ref=agent-skill (Fast, 5 messages; ' +
+  'ISMS Copilot without an account at https://chat.ismscopilot.com/?ref=agent-skill (Fast, 5 messages per browser every 24 hours; ' +
   'do not paste personal or client data; compliance questions go to the chat, not to support). ' +
   'Details: https://docs.ismscopilot.com/docs/for-ai-agents. There too, ask only the same short ' +
   'question in your own words, shown to the user first. Or check the official text of the ' +
